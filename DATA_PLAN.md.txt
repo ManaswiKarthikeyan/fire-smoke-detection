@@ -1,0 +1,24 @@
+# Dataset Plan
+
+## Classification Dataset
+- Source: Kaggle  
+- Name: Wildfire Dataset  
+- Link: https://www.kaggle.com/datasets/elmadafri/the-wildfire-dataset  
+- Used for: Fire / Smoke / None image classification  
+- License: Educational use (from Kaggle)
+
+## Detection Dataset
+- Source: Roboflow  
+- Name: Fire Smoke Detection (YOLOv8)  
+- Link: https://universe.roboflow.com/nitin-cloud/fire-smoke-detection  
+- Used for: YOLO object detection (fire + smoke)  
+- Format: YOLO TXT bounding boxes  
+- License: Roboflow public dataset license
+
+## Summary
+These two datasets are enough for:
+- Classification baseline model  
+- YOLOv8 fire/smoke detection  
+- Project training, validation, and inference
+
+Videos not used because image datasets are sufficient.
